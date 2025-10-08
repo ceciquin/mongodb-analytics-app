@@ -1,0 +1,39 @@
+{
+  "name": "mongodb-analytics-app",
+  "version": "1.0.0",
+  "description": "MongoDB Analytics Platform for User Events",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test-connection": "node src/scripts/testConnection.js",
+    "verify-schema": "node src/scripts/verifySchema.js",
+    "insert-test": "node src/scripts/insertTestData.js",
+    "run-rollups": "node src/scripts/runRollups.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "dotenv": "^16.6.1",
+    "mongodb": "^5.9.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "mongodb",
+    "analytics",
+    "events",
+    "atlas"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ceciquin/mongodb-analytics-app.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ceciquin/mongodb-analytics-app/issues"
+  },
+  "homepage": "https://github.com/ceciquin/mongodb-analytics-app#readme"
+}
