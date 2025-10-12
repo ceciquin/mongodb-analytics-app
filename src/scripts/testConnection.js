@@ -2,7 +2,7 @@ const database = require('../config/database');
 const verificationService = require('../services/verificationService');
 
 async function testConnection() {
-  console.log('🧪 TEST DE CONEXIÓN A MONGODB ATLAS');
+  console.log(' TEST DE CONEXIÓN A MONGODB ATLAS');
   console.log('=====================================\n');
 
   try {
